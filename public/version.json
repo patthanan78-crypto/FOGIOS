@@ -1,0 +1,17 @@
+{
+  "osName": "Foggy Book OS",
+  "codename": "FOGI OS",
+  "version": "1.3.1",
+  "releaseType": "main",
+  "updaterPolicy": "keep-data-and-settings",
+  "message": "No data will be removed, no setting will be reset.",
+  "features": [
+    "Real-OS Top-Bar & Taskbar Wi-Fi Connection Button (1.3.1)",
+    "Live Hardware Wi-Fi Bridge + Offline Built-In Wi-Fi Page",
+    "One-Step Full ISO Builder (BUILD_OS.SH --build)",
+    "Main Bootable ISO + Mist Browser",
+    "29 Play Store Apps & Built-in Workspace Apps",
+    "Spotlight (Ctrl+K) & Control Center"
+  ],
+  "appUrl": "https://ais-pre-4azx3dwnr3pvciibxkekze-901980656063.asia-northeast1.run.app"
+}

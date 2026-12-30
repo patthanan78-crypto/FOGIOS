@@ -1,0 +1,6 @@
+{
+  "name": "Foggy Book OS — FOGI OS",
+  "description": "Official preview and interactive desktop for Foggy Book OS (FOGI OS), a calm desktop operating system blending macOS poise with Windows productivity. Download a mountable ISO-9660 setup image and customize the floating taskbar live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
