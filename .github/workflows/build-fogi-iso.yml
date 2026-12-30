@@ -29,9 +29,9 @@ jobs:
 
       - name: Generate BUILD_OS.SH from source
         run: |
-          npm install --no-audit --no-fund
-          mkdir -p out
-          npx tsx -e "
+          mkdir -p out /tmp/tsx-runner
+          npm install --prefix /tmp/tsx-runner --no-save --no-audit --no-fund tsx
+          /tmp/tsx-runner/node_modules/.bin/tsx -e "
           import { generateIsoImage } from './src/utils/isoBuilder';
           import { DEFAULT_TASKBAR_SETTINGS } from './src/data/osData';
           import fs from 'node:fs';
